@@ -46,6 +46,6 @@
 ---
 
 ## 👨‍💻 Author
-**Humoyun Saydullayev**  
+**Khumoyun Saydullayev**  
 Object-Oriented Programming (OOP) - KIUT  
 GitHub: [@HumoyunSaydullayev](https://github.com/HumoyunSaydullayev)
