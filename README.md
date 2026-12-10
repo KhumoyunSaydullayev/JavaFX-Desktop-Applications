@@ -38,7 +38,7 @@
    - JavaFX SDK configured (or running via Maven)
 2. **Clone & Open:**
    ```bash
-   git clone https://github.com/HumoyunSaydullayev/JavaFX-Desktop-Applications.git
+   git clone https://github.com/KhumoyunSaydullayev/JavaFX-Desktop-Applications.git
    ```
 3. Open any project subfolder (e.g., `ilon` or `Animation`) in **IntelliJ IDEA** or your preferred Java IDE.
 4. Run `HelloApplication.java`.
@@ -48,4 +48,4 @@
 ## 👨‍💻 Author
 **Khumoyun Saydullayev**  
 Object-Oriented Programming (OOP) - KIUT  
-GitHub: [@HumoyunSaydullayev](https://github.com/HumoyunSaydullayev)
+GitHub: [@KhumoyunSaydullayev](https://github.com/KhumoyunSaydullayev)
